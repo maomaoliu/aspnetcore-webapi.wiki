@@ -1,0 +1,29 @@
+### 任务描述：
+
+1. 完成对`Controller`的`Get()`方法的单元测试。
+
+```
+$ cd booking-api
+$ dotnet new xunit -n BookingApi.Test
+$ cd BookingApi.Test
+$ dotnet add reference ../BookingApi/BookingApi.csproj
+$ cd ..
+$ dotnet sln add BookingApi.Test/BookingApi.Test.csproj
+```
+
+2. 完成对请求`GET /api/bookings`的集成测试。
+
+```
+$ mkdir BookingApi.IntegrationTests
+$ cd BookingApi.IntegrationTests
+$ dotnet new xunit
+$ cd ..
+$ dotnet sln add BookingApi.IntegrationTests
+$ BookingApi.IntegrationTests.csproj
+```
+
+### 参考：
+
+[Unit testing C# in .NET Core using dotnet test and xUnit](https://docs.microsoft.com/en-au/dotnet/core/testing/unit-testing-with-dotnet-test)
+
+[Integration testing in ASP.NET Core](https://docs.microsoft.com/en-au/aspnet/core/testing/integration-testing)
