@@ -1,6 +1,6 @@
 ### 任务描述：
 
-1. 完成对`Controller`的`Get()`方法的单元测试。
+#### 完成对`Controller`的`Get()`方法的单元测试。
 
 ```
 $ cd booking-api
@@ -28,7 +28,7 @@ public class BookingsControllerTests
 }
 ```
 
-2. 完成对请求`GET /api/bookings`的集成测试。
+#### 完成对请求`GET /api/bookings`的集成测试。
 
 ```
 $ mkdir BookingApi.IntegrationTests
