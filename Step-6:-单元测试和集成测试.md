@@ -34,10 +34,18 @@ public class BookingsControllerTests
 $ mkdir BookingApi.IntegrationTests
 $ cd BookingApi.IntegrationTests
 $ dotnet new xunit
+$ dotnet add reference ../BookingApi/BookingApi.csproj
 $ cd ..
-$ dotnet sln add BookingApi.IntegrationTests
-$ BookingApi.IntegrationTests.csproj
+$ dotnet sln add BookingApi.IntegrationTests/BookingApi.IntegrationTests.csproj
 ```
+
+需要使用的包：
+
+```
+<PackageReference Include="Microsoft.AspNetCore.TestHost" Version="2.0.1" />
+<PackageReference Include="Newtonsoft.Json" Version="11.0.1-beta1" />
+```
+
 
 ### 参考：
 
