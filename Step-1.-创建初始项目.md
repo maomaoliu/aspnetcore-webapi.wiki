@@ -9,6 +9,9 @@ $ dotnet new sln -n BookingApi
 $ dotnet new webapi -n BookingApi
 $ dotnet sln add ./BookingApi/BookingApi.csproj
 ```
+
+使用IDE打开solution，查看代码结构。
+
 ### 参考：
 
 查看可用的`dotnet`命令
