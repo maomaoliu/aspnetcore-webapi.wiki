@@ -46,6 +46,28 @@ $ dotnet sln add BookingApi.IntegrationTests/BookingApi.IntegrationTests.csproj
 <PackageReference Include="Newtonsoft.Json" Version="11.0.1-beta1" />
 ```
 
+```
+
+public class RetrieveBookingsTests
+{
+    private readonly TestServer _server;
+    private readonly HttpClient _client;
+
+    public RetrieveBookingsTests()
+    {
+        _server = new TestServer(new WebHostBuilder()
+            .UseStartup<Startup>());
+        _client = _server.CreateClient();
+    }
+
+    [Fact]
+    // TODO: to test "/api/bookings"
+    public void ShouldGetBookingList()
+    {
+        Assert.False(true);
+    }
+}
+```
 
 ### 参考：
 
