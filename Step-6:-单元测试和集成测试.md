@@ -12,16 +12,18 @@ $ dotnet sln add BookingApi.Test/BookingApi.Test.csproj
 ```
 
 创建测试，并修改其方法，完成单元测试。
+需要使用的包Moq：
+`<PackageReference Include="Moq" Version="4.7.145" />`
 
 ```
-    public class BookingsControllerTests
+public class BookingsControllerTests
+{
+    [Fact]
+    public void GetBookings()
     {
-        [Fact]
-        public void GetBookings()
-        {
-            Assert.False(true);
-        }
+        Assert.False(true);
     }
+}
 ```
 
 2. 完成对请求`GET /api/bookings`的集成测试。
