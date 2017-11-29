@@ -11,6 +11,19 @@ $ cd ..
 $ dotnet sln add BookingApi.Test/BookingApi.Test.csproj
 ```
 
+创建测试，并修改其方法，完成单元测试。
+
+```
+    public class BookingsControllerTests
+    {
+        [Fact]
+        public void GetBookings()
+        {
+            Assert.False(true);
+        }
+    }
+```
+
 2. 完成对请求`GET /api/bookings`的集成测试。
 
 ```
